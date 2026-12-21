@@ -18,11 +18,14 @@ export function CartProvider({ children }) {
   const [cart, setCart] = useState(EMPTY_CART)
   const [loading, setLoading] = useState(true)
 
+  const normalizeCart = (data) =>
+    data && Array.isArray(data.items) ? data : EMPTY_CART
+
   const fetchCart = useCallback(async () => {
     try {
       setLoading(true)
       const { data } = await api.get('/cart')
-      setCart(data)
+      setCart(normalizeCart(data))
     } catch {
       setCart(EMPTY_CART)
     } finally {
@@ -36,26 +39,30 @@ export function CartProvider({ children }) {
 
   const addItem = async (productId, variantId = null, quantity = 1) => {
     const { data } = await api.post('/cart/items', { productId, variantId, quantity })
-    setCart(data)
-    return data
+    const safe = normalizeCart(data)
+    setCart(safe)
+    return safe
   }
 
   const updateItem = async (itemId, quantity) => {
     const { data } = await api.put(`/cart/items/${itemId}`, { quantity })
-    setCart(data)
-    return data
+    const safe = normalizeCart(data)
+    setCart(safe)
+    return safe
   }
 
   const removeItem = async (itemId) => {
     const { data } = await api.delete(`/cart/items/${itemId}`)
-    setCart(data)
-    return data
+    const safe = normalizeCart(data)
+    setCart(safe)
+    return safe
   }
 
   const clearCart = async () => {
     const { data } = await api.delete('/cart')
-    setCart(data)
-    return data
+    const safe = normalizeCart(data)
+    setCart(safe)
+    return safe
   }
 
   return (

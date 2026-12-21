@@ -49,8 +49,9 @@ export default function ProductDetailsPage() {
         api.get(`/products/${data.id}/reviews`),
         api.get('/products', { params: { size: 4 } }),
       ])
-      setReviews(revRes.data)
-      setRelated((allRes.data.content || []).filter((p) => p.id !== data.id).slice(0, 3))
+      setReviews(Array.isArray(revRes.data) ? revRes.data : [])
+      const allList = Array.isArray(allRes.data?.content) ? allRes.data.content : []
+      setRelated(allList.filter((p) => p.id !== data.id).slice(0, 3))
     } catch (err) {
       setError(err.friendlyMessage || 'Product not found.')
     } finally {

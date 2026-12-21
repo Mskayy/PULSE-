@@ -22,7 +22,9 @@ export default function ShopPage() {
   const [sort, setSort] = useState(searchParams.get('sort') || 'newest')
 
   useEffect(() => {
-    api.get('/categories').then(({ data }) => setCategories(data)).catch(() => {})
+    api.get('/categories')
+      .then(({ data }) => setCategories(Array.isArray(data) ? data : []))
+      .catch(() => {})
   }, [])
 
   const fetchProducts = useCallback(async () => {
@@ -37,7 +39,7 @@ export default function ShopPage() {
       if (inStock) params.inStock = true
 
       const { data } = await api.get('/products', { params })
-      setProducts(data.content || [])
+      setProducts(Array.isArray(data?.content) ? data.content : [])
     } catch (err) {
       setError(err.friendlyMessage || 'Could not load products.')
     } finally {
@@ -182,7 +184,7 @@ export default function ShopPage() {
           />
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {products.map((product, index) => (
+            {(Array.isArray(products) ? products : []).map((product, index) => (
               <Reveal key={product.id} variant="slide-up" delay={Math.min(index, 5) * 65}>
                 <ProductCard product={product} />
               </Reveal>

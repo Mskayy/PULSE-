@@ -27,7 +27,8 @@ export default function Navbar() {
   useEffect(() => {
     api.get('/storefront/banners')
       .then(({ data }) => {
-        const ann = data.find((b) => b.placement === 'ANNOUNCEMENT' && b.active)
+        const banners = Array.isArray(data) ? data : []
+        const ann = banners.find((b) => b.placement === 'ANNOUNCEMENT' && b.active)
         if (ann) setAnnouncement(ann)
       })
       .catch(() => {})

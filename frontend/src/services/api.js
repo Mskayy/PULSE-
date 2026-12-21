@@ -40,6 +40,17 @@ api.interceptors.request.use((config) => {
 
 api.interceptors.response.use(
   (response) => {
+    const contentType = response.headers?.['content-type'] || ''
+    const isHtmlFallback =
+      contentType.includes('text/html') ||
+      (typeof response.data === 'string' && response.data.trimStart().startsWith('<'))
+    if (isHtmlFallback) {
+      return Promise.reject(
+        Object.assign(new Error('Unexpected HTML response from API endpoint.'), {
+          friendlyMessage: 'Backend API is unavailable. Please ensure the PULSE API server is configured and running.',
+        })
+      )
+    }
     const newSession = response.headers['x-cart-session']
     if (newSession) {
       localStorage.setItem(CART_SESSION_KEY, newSession)

@@ -22,8 +22,8 @@ export default function AccountPage() {
     if (user) {
       setFullName(user.fullName || '')
       setPhone(user.phone || '')
-      api.get('/orders/my-orders').then(({ data }) => setOrders(data)).catch(() => {})
-      api.get('/account/addresses').then(({ data }) => setAddresses(data)).catch(() => {})
+      api.get('/orders/my-orders').then(({ data }) => setOrders(Array.isArray(data) ? data : [])).catch(() => {})
+      api.get('/account/addresses').then(({ data }) => setAddresses(Array.isArray(data) ? data : [])).catch(() => {})
     }
   }, [user])
 

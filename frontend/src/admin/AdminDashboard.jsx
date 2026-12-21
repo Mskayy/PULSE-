@@ -64,32 +64,32 @@ export default function AdminDashboard() {
         setDashboard(data)
       } else if (activeTab === 'products') {
         const [pRes, cRes] = await Promise.all([api.get('/admin/products'), api.get('/admin/categories')])
-        setProducts(pRes.data)
-        setCategories(cRes.data)
+        setProducts(Array.isArray(pRes.data) ? pRes.data : [])
+        setCategories(Array.isArray(cRes.data) ? cRes.data : [])
       } else if (activeTab === 'orders') {
         const { data } = await api.get('/admin/orders', { params: { search: orderSearch, size: 50 } })
-        setOrders(data.content || [])
+        setOrders(Array.isArray(data?.content) ? data.content : [])
       } else if (activeTab === 'customers') {
         const { data } = await api.get('/admin/customers', { params: { search: customerSearch, size: 50 } })
-        setCustomers(data.content || [])
+        setCustomers(Array.isArray(data?.content) ? data.content : [])
       } else if (activeTab === 'catalog') {
         const [cRes, cpRes] = await Promise.all([api.get('/admin/categories'), api.get('/admin/coupons')])
-        setCategories(cRes.data)
-        setCoupons(cpRes.data)
+        setCategories(Array.isArray(cRes.data) ? cRes.data : [])
+        setCoupons(Array.isArray(cpRes.data) ? cpRes.data : [])
       } else if (activeTab === 'content') {
         const [bRes, fRes, polRes] = await Promise.all([
           api.get('/admin/banners'), api.get('/admin/faqs'), api.get('/admin/policies'),
         ])
-        setBanners(bRes.data)
-        setFaqs(fRes.data)
-        setPolicies(polRes.data)
+        setBanners(Array.isArray(bRes.data) ? bRes.data : [])
+        setFaqs(Array.isArray(fRes.data) ? fRes.data : [])
+        setPolicies(Array.isArray(polRes.data) ? polRes.data : [])
       } else if (activeTab === 'inbox') {
         const [mRes, rRes, sRes] = await Promise.all([
           api.get('/admin/messages'), api.get('/admin/reviews'), api.get('/admin/subscribers'),
         ])
-        setMessages(mRes.data)
-        setReviews(rRes.data)
-        setSubscribers(sRes.data)
+        setMessages(Array.isArray(mRes.data) ? mRes.data : [])
+        setReviews(Array.isArray(rRes.data) ? rRes.data : [])
+        setSubscribers(Array.isArray(sRes.data) ? sRes.data : [])
       } else if (activeTab === 'settings') {
         const { data } = await api.get('/storefront/settings')
         setSettings(data)

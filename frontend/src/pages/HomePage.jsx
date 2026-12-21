@@ -103,9 +103,10 @@ export default function HomePage() {
         api.get('/storefront/banners'),
         api.get('/categories'),
       ])
-      setProducts(prodRes.data)
-      setCategories(catRes.data || [])
-      const promo = bannerRes.data.find((b) => b.placement === 'PROMOTIONAL' && b.active)
+      setProducts(Array.isArray(prodRes.data) ? prodRes.data : [])
+      setCategories(Array.isArray(catRes.data) ? catRes.data : [])
+      const banners = Array.isArray(bannerRes.data) ? bannerRes.data : []
+      const promo = banners.find((b) => b.placement === 'PROMOTIONAL' && b.active)
       if (promo) setPromoBanner(promo)
     } catch (err) {
       setError(err.friendlyMessage || 'Could not load featured collection.')
@@ -227,7 +228,7 @@ export default function HomePage() {
               ))}
             </div>
 
-            {categories.length > 0 && (
+            {Array.isArray(categories) && categories.length > 0 && (
               <div className="flex flex-wrap items-center gap-2" aria-label="Browse by category">
                 {categories.map((cat) => (
                   <Link
@@ -249,7 +250,7 @@ export default function HomePage() {
           <ErrorState message={error} onRetry={loadHome} />
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {products
+            {(Array.isArray(products) ? products : [])
               .filter((p) =>
                 collectionTab === 'new'
                   ? NEW_EDITION_SLUGS.has(p.slug)

@@ -15,8 +15,9 @@ export default function FaqPage() {
       setLoading(true)
       setError(null)
       const { data } = await api.get('/storefront/faqs')
-      setFaqs(data)
-      if (data.length) setOpenId(data[0].id)
+      const list = Array.isArray(data) ? data : []
+      setFaqs(list)
+      if (list.length) setOpenId(list[0].id)
     } catch (err) {
       setError(err.friendlyMessage || 'Could not load FAQs.')
     } finally {
