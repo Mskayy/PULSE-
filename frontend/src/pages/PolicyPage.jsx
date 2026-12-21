@@ -3,6 +3,7 @@ import StoreLayout from '../layouts/StoreLayout'
 import { ErrorState } from '../components/States'
 import api from '../services/api'
 import { formatDate } from '../utils/format'
+import { STATIC_POLICIES } from '../data/staticFallback'
 
 export default function PolicyPage({ slug }) {
   const [policy, setPolicy] = useState(null)
@@ -16,7 +17,11 @@ export default function PolicyPage({ slug }) {
       const { data } = await api.get(`/storefront/policies/${slug}`)
       setPolicy(data)
     } catch (err) {
-      setError(err.friendlyMessage || 'Could not load policy.')
+      if (STATIC_POLICIES[slug]) {
+        setPolicy(STATIC_POLICIES[slug])
+      } else {
+        setError(err.friendlyMessage || 'Could not load policy.')
+      }
     } finally {
       setLoading(false)
     }

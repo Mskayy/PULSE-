@@ -10,6 +10,11 @@ import { formatPKR, formatDate } from '../utils/format'
 import { useCart } from '../context/CartContext'
 import { useAuth } from '../context/AuthContext'
 import { useToast } from '../context/ToastContext'
+import {
+  STATIC_PRODUCTS,
+  getStaticProductBySlug,
+  getStaticReviewsForProduct,
+} from '../data/staticFallback'
 
 export default function ProductDetailsPage() {
   const { slug } = useParams()
@@ -53,7 +58,19 @@ export default function ProductDetailsPage() {
       const allList = Array.isArray(allRes.data?.content) ? allRes.data.content : []
       setRelated(allList.filter((p) => p.id !== data.id).slice(0, 3))
     } catch (err) {
-      setError(err.friendlyMessage || 'Product not found.')
+      const fallback = getStaticProductBySlug(slug)
+      if (fallback) {
+        setProduct(fallback)
+        setActiveImage(0)
+        setQuantity(1)
+        const firstVariant =
+          fallback.variants?.find((v) => v.active && v.stockQuantity > 0) || fallback.variants?.[0] || null
+        setSelectedVariant(firstVariant)
+        setReviews(getStaticReviewsForProduct(slug))
+        setRelated(STATIC_PRODUCTS.filter((p) => p.id !== fallback.id).slice(0, 3))
+      } else {
+        setError(err.friendlyMessage || 'Product not found.')
+      }
     } finally {
       setLoading(false)
     }

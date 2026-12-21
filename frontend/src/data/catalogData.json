@@ -1,0 +1,1333 @@
+﻿{
+    "products":  [
+                     {
+                         "id":  12,
+                         "categoryId":  3,
+                         "categoryName":  "Lightweight Wireless",
+                         "categorySlug":  "lightweight-wireless",
+                         "name":  "PULSE ARCTIC",
+                         "slug":  "pulse-arctic",
+                         "tagline":  "Cool minimalism in ice blue.",
+                         "shortDescription":  "Minimalist wireless over-ear headphones in soft Ice Blue with refined metallic details.",
+                         "description":  "Designed for effortless everyday versatility, PULSE ARCTIC pairs a calm Ice Blue silhouette with lightweight memory-foam cushions and crisp wireless clarity.",
+                         "price":  29500.00,
+                         "compareAtPrice":  null,
+                         "stockQuantity":  24,
+                         "sku":  "PLS-ARC-012",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  12,
+                                            "imageUrl":  "/assets/products/pulse-arctic/primary.jpg",
+                                            "altText":  "PULSE ARCTIC Ice Blue Minimalist Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  21,
+                                              "name":  "Ice Blue",
+                                              "colorHex":  "#BFD6E2",
+                                              "skuSuffix":  "ICB",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  16,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  22,
+                                              "name":  "Frosted Silver",
+                                              "colorHex":  "#D8E0E5",
+                                              "skuSuffix":  "FSV",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  8,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  45,
+                                           "specLabel":  "Colorway",
+                                           "specValue":  "Soft Ice Blue matte shell with satin metal trim",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  46,
+                                           "specLabel":  "Weight",
+                                           "specValue":  "225g balanced lightweight headband",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  47,
+                                           "specLabel":  "Connectivity",
+                                           "specValue":  "Bluetooth 5.4 multipoint \u0026 USB-C audio",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  48,
+                                           "specLabel":  "Battery Life",
+                                           "specValue":  "Up to 38 hours continuous listening",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.950093Z"
+                     },
+                     {
+                         "id":  11,
+                         "categoryId":  4,
+                         "categoryName":  "Noise-Cancelling",
+                         "categorySlug":  "noise-cancelling",
+                         "name":  "PULSE SPECTRA",
+                         "slug":  "pulse-spectra",
+                         "tagline":  "Warm metallic poise in champagne gold.",
+                         "shortDescription":  "Premium over-ear headphones in Matte Champagne Gold with sculpted metallic accents.",
+                         "description":  "PULSE SPECTRA pairs sophisticated Matte Champagne Gold anodized yokes with plush acoustic cushions for immersive listening and everyday elegance.",
+                         "price":  46000.00,
+                         "compareAtPrice":  49500.00,
+                         "stockQuantity":  14,
+                         "sku":  "PLS-SPC-011",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  11,
+                                            "imageUrl":  "/assets/products/pulse-spectra/primary.jpg",
+                                            "altText":  "PULSE SPECTRA Matte Champagne Gold Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  19,
+                                              "name":  "Matte Champagne Gold",
+                                              "colorHex":  "#C9B28C",
+                                              "skuSuffix":  "MCG",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  9,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  20,
+                                              "name":  "Warm Pewter",
+                                              "colorHex":  "#9A8E7D",
+                                              "skuSuffix":  "WPW",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  5,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  41,
+                                           "specLabel":  "Finish",
+                                           "specValue":  "Matte Champagne Gold brushed aluminum hardware",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  42,
+                                           "specLabel":  "Isolation",
+                                           "specValue":  "Hybrid active noise cancellation \u0026 transparency",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  43,
+                                           "specLabel":  "Driver Architecture",
+                                           "specValue":  "42mm beryllium-coated dynamic driver",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  44,
+                                           "specLabel":  "Battery Life",
+                                           "specValue":  "Up to 44 hours wireless playback",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.943885Z"
+                     },
+                     {
+                         "id":  10,
+                         "categoryId":  1,
+                         "categoryName":  "Wireless Over-Ear",
+                         "categorySlug":  "wireless-over-ear",
+                         "name":  "PULSE OBSIDIAN",
+                         "slug":  "pulse-obsidian",
+                         "tagline":  "Architectural calm in forest green.",
+                         "shortDescription":  "Sophisticated Forest Green luxury headphones with bio-cellulose drivers and gunmetal accents.",
+                         "description":  "Finished in deep Forest Green with subtle gunmetal hardware, PULSE OBSIDIAN delivers organic vocal warmth, dual beamforming microphones, and enduring everyday poise.",
+                         "price":  37500.00,
+                         "compareAtPrice":  41000.00,
+                         "stockQuantity":  15,
+                         "sku":  "PLS-OBS-010",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  10,
+                                            "imageUrl":  "/assets/products/pulse-obsidian/primary.jpg",
+                                            "altText":  "PULSE OBSIDIAN Forest Green Luxury Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  17,
+                                              "name":  "Forest Green",
+                                              "colorHex":  "#22382C",
+                                              "skuSuffix":  "FGR",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  10,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  18,
+                                              "name":  "Charcoal Bronze",
+                                              "colorHex":  "#39332D",
+                                              "skuSuffix":  "CBZ",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  5,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  37,
+                                           "specLabel":  "Aesthetic",
+                                           "specValue":  "Deep forest-green leather with gunmetal hardware",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  38,
+                                           "specLabel":  "Driver Architecture",
+                                           "specValue":  "40mm bio-cellulose acoustic diaphragm",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  39,
+                                           "specLabel":  "Microphones",
+                                           "specValue":  "Dual beamforming mics for clear voice calls",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  40,
+                                           "specLabel":  "Connectivity",
+                                           "specValue":  "Bluetooth 5.4 \u0026 3.5mm passive listening mode",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.935995Z"
+                     },
+                     {
+                         "id":  9,
+                         "categoryId":  3,
+                         "categoryName":  "Lightweight Wireless",
+                         "categorySlug":  "lightweight-wireless",
+                         "name":  "PULSE CLOUD",
+                         "slug":  "pulse-cloud",
+                         "tagline":  "Weightless clarity in pearl white.",
+                         "shortDescription":  "Clean, minimalist Pearl White wireless headphones engineered for effortless all-day wear.",
+                         "description":  "At just 218 grams, PULSE CLOUD pairs a calm Pearl White silhouette with featherweight memory-foam cushions and multipoint wireless switching for travel and studio commutes.",
+                         "price":  26500.00,
+                         "compareAtPrice":  null,
+                         "stockQuantity":  28,
+                         "sku":  "PLS-CLD-009",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  9,
+                                            "imageUrl":  "/assets/products/pulse-cloud/primary.jpg",
+                                            "altText":  "PULSE CLOUD Pearl White Minimalist Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  15,
+                                              "name":  "Pearl White",
+                                              "colorHex":  "#F5F3EE",
+                                              "skuSuffix":  "PWH",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  18,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  16,
+                                              "name":  "Soft Sand",
+                                              "colorHex":  "#E5D9C9",
+                                              "skuSuffix":  "SND",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  10,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  33,
+                                           "specLabel":  "Weight",
+                                           "specValue":  "218g ultra-lightweight articulated frame",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  34,
+                                           "specLabel":  "Finish",
+                                           "specValue":  "Matte pearl-white shell with champagne trim",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  35,
+                                           "specLabel":  "Connectivity",
+                                           "specValue":  "Dual-device Bluetooth multipoint",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  36,
+                                           "specLabel":  "Portability",
+                                           "specValue":  "Flat-folding hinges with linen travel case",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.930015Z"
+                     },
+                     {
+                         "id":  8,
+                         "categoryId":  1,
+                         "categoryName":  "Wireless Over-Ear",
+                         "categorySlug":  "wireless-over-ear",
+                         "name":  "PULSE ECLIPSE",
+                         "slug":  "pulse-eclipse",
+                         "tagline":  "Warmth sculpted in deep burgundy.",
+                         "shortDescription":  "Statement wireless over-ear headphones in Deep Burgundy leather and dark bronze hardware.",
+                         "description":  "PULSE ECLIPSE blends rich Deep Burgundy protein leather with warm dark-bronze accents for listeners who want expressive character without sacrificing quiet-luxury restraint.",
+                         "price":  34500.00,
+                         "compareAtPrice":  38000.00,
+                         "stockQuantity":  19,
+                         "sku":  "PLS-ECL-008",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  8,
+                                            "imageUrl":  "/assets/products/pulse-eclipse/primary.jpg",
+                                            "altText":  "PULSE ECLIPSE Deep Burgundy Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  13,
+                                              "name":  "Deep Burgundy",
+                                              "colorHex":  "#5A1E28",
+                                              "skuSuffix":  "DBG",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  12,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  14,
+                                              "name":  "Dark Bronze",
+                                              "colorHex":  "#5C4938",
+                                              "skuSuffix":  "DBZ",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  7,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  29,
+                                           "specLabel":  "Tuning",
+                                           "specValue":  "Warm editorial tonal balance with rich midrange",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  30,
+                                           "specLabel":  "Materials",
+                                           "specValue":  "Deep burgundy protein leather \u0026 bronze yokes",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  31,
+                                           "specLabel":  "Battery Life",
+                                           "specValue":  "Up to 40 hours continuous wireless playback",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  32,
+                                           "specLabel":  "Charging",
+                                           "specValue":  "USB-C rapid charge (10 min = 5 hours)",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.925032Z"
+                     },
+                     {
+                         "id":  7,
+                         "categoryId":  2,
+                         "categoryName":  "Studio",
+                         "categorySlug":  "studio",
+                         "name":  "PULSE NOVA",
+                         "slug":  "pulse-nova",
+                         "tagline":  "Precision-milled metallic poise.",
+                         "shortDescription":  "Modern metallic luxury headphones in brushed Titanium Silver with reference acoustic tuning.",
+                         "description":  "Crafted from CNC-machined Titanium Silver aluminum, PULSE NOVA brings studio-grade transparency and effortless clamping balance to critical listening and daily work.",
+                         "price":  44000.00,
+                         "compareAtPrice":  null,
+                         "stockQuantity":  16,
+                         "sku":  "PLS-NOV-007",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  7,
+                                            "imageUrl":  "/assets/products/pulse-nova/primary.jpg",
+                                            "altText":  "PULSE NOVA Titanium Silver Luxury Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  11,
+                                              "name":  "Titanium Silver",
+                                              "colorHex":  "#C8CDD3",
+                                              "skuSuffix":  "TSV",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  10,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  12,
+                                              "name":  "Brushed Pewter",
+                                              "colorHex":  "#8E949B",
+                                              "skuSuffix":  "BPW",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  6,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  25,
+                                           "specLabel":  "Chassis",
+                                           "specValue":  "CNC-machined titanium-silver aluminum yokes",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  26,
+                                           "specLabel":  "Acoustic Profile",
+                                           "specValue":  "Reference-grade neutral studio staging",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  27,
+                                           "specLabel":  "Connectivity",
+                                           "specValue":  "USB-C lossless DAC, 3.5mm \u0026 Bluetooth 5.4",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  28,
+                                           "specLabel":  "Cushioning",
+                                           "specValue":  "Perforated acoustic lambskin-feel earpads",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.919052Z"
+                     },
+                     {
+                         "id":  6,
+                         "categoryId":  4,
+                         "categoryName":  "Noise-Cancelling",
+                         "categorySlug":  "noise-cancelling",
+                         "name":  "PULSE AURA",
+                         "slug":  "pulse-aura",
+                         "tagline":  "Pure silence in midnight matte.",
+                         "shortDescription":  "Minimalist premium over-ear ANC headphones in Midnight Black with satin metal yokes.",
+                         "description":  "PULSE AURA pairs adaptive hybrid noise cancellation with a monolithic Midnight Black finish. Soft-touch earcups and a sculpted acoustic chamber deliver deep, uncolored clarity.",
+                         "price":  39500.00,
+                         "compareAtPrice":  43000.00,
+                         "stockQuantity":  22,
+                         "sku":  "PLS-AUR-006",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  6,
+                                            "imageUrl":  "/assets/products/pulse-aura/primary.jpg",
+                                            "altText":  "PULSE AURA Midnight Black Over-Ear Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  9,
+                                              "name":  "Midnight Black",
+                                              "colorHex":  "#16161A",
+                                              "skuSuffix":  "MBK",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  14,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  10,
+                                              "name":  "Satin Slate",
+                                              "colorHex":  "#2E3036",
+                                              "skuSuffix":  "SSL",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  8,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  21,
+                                           "specLabel":  "Isolation",
+                                           "specValue":  "Adaptive hybrid active noise cancellation",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  22,
+                                           "specLabel":  "Driver Architecture",
+                                           "specValue":  "42mm titanium-coated dynamic driver",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  23,
+                                           "specLabel":  "Battery Life",
+                                           "specValue":  "Up to 45 hours ANC on / 60 hours off",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  24,
+                                           "specLabel":  "Finish",
+                                           "specValue":  "Matte midnight-black anodized chassis",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.914069Z"
+                     },
+                     {
+                         "id":  5,
+                         "categoryId":  5,
+                         "categoryName":  "Gaming",
+                         "categorySlug":  "gaming",
+                         "name":  "PULSE PLAY",
+                         "slug":  "pulse-play",
+                         "tagline":  "Restrained precision for play.",
+                         "shortDescription":  "Clean over-ear gaming headphones with integrated microphone and zero visual clutter.",
+                         "description":  "PULSE PLAY brings quiet luxury to interactive audio. With plush breathable cushions, an integrated low-profile microphone, and zero aggressive graphics, it moves seamlessly from desk to living room.",
+                         "price":  28900.00,
+                         "compareAtPrice":  null,
+                         "stockQuantity":  20,
+                         "sku":  "PLS-PLY-005",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  5,
+                                            "imageUrl":  "/assets/products/pulse-play/primary.jpg",
+                                            "altText":  "PULSE PLAY Gaming Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  8,
+                                              "name":  "Charcoal Slate",
+                                              "colorHex":  "#39332D",
+                                              "skuSuffix":  "SLT",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  20,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  17,
+                                           "specLabel":  "Microphone",
+                                           "specValue":  "Integrated retractable clear-voice boom mic",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  18,
+                                           "specLabel":  "Cushions",
+                                           "specValue":  "Breathable fabric-leather hybrid padding",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  19,
+                                           "specLabel":  "Aesthetic",
+                                           "specValue":  "Zero RGB lighting, matte charcoal finish",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  20,
+                                           "specLabel":  "Compatibility",
+                                           "specValue":  "PC, console, and mobile 3.5mm / USB-C",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.909085Z"
+                     },
+                     {
+                         "id":  4,
+                         "categoryId":  4,
+                         "categoryName":  "Noise-Cancelling",
+                         "categorySlug":  "noise-cancelling",
+                         "name":  "PULSE PRO",
+                         "slug":  "pulse-pro",
+                         "tagline":  "Quiet luxury, engineered.",
+                         "shortDescription":  "Flagship active noise-cancelling over-ear headphones with brushed metal details.",
+                         "description":  "PULSE PRO represents the flagship expression of Pulse by Mskayy. Brushed metal yokes, deep memory-foam ear cushions, and adaptive quietness let the music breathe.",
+                         "price":  48500.00,
+                         "compareAtPrice":  52000.00,
+                         "stockQuantity":  12,
+                         "sku":  "PLS-PRO-004",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  4,
+                                            "imageUrl":  "/assets/products/pulse-pro/primary.jpg",
+                                            "altText":  "PULSE PRO Noise-Cancelling Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  6,
+                                              "name":  "Brushed Bronze",
+                                              "colorHex":  "#82705D",
+                                              "skuSuffix":  "BRZ",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  6,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  7,
+                                              "name":  "Deep Obsidian",
+                                              "colorHex":  "#171512",
+                                              "skuSuffix":  "OBS",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  6,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  13,
+                                           "specLabel":  "Isolation",
+                                           "specValue":  "Hybrid active noise cancellation \u0026 ambient mode",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  14,
+                                           "specLabel":  "Materials",
+                                           "specValue":  "Brushed metal yokes \u0026 lambskin-feel cushions",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  15,
+                                           "specLabel":  "Finish",
+                                           "specValue":  "Engraved PULSE acoustic grille plate",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  16,
+                                           "specLabel":  "Charging",
+                                           "specValue":  "USB-C",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.904102Z"
+                     },
+                     {
+                         "id":  3,
+                         "categoryId":  3,
+                         "categoryName":  "Lightweight Wireless",
+                         "categorySlug":  "lightweight-wireless",
+                         "name":  "PULSE AIR",
+                         "slug":  "pulse-air",
+                         "tagline":  "Featherweight daily companion.",
+                         "shortDescription":  "Slim, lightweight wireless headphones with minimal tactile controls for commute and travel.",
+                         "description":  "PULSE AIR reduces bulk without compromising poise. Designed for effortless all-day wear, it folds cleanly into carry luggage and keeps controls intuitive.",
+                         "price":  21500.00,
+                         "compareAtPrice":  null,
+                         "stockQuantity":  30,
+                         "sku":  "PLS-AIR-003",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  3,
+                                            "imageUrl":  "/assets/products/pulse-air/primary.jpg",
+                                            "altText":  "PULSE AIR Lightweight Wireless Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  4,
+                                              "name":  "Soft Beige",
+                                              "colorHex":  "#E5D9C9",
+                                              "skuSuffix":  "BGE",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  15,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  5,
+                                              "name":  "Muted Taupe",
+                                              "colorHex":  "#B8A48E",
+                                              "skuSuffix":  "TPE",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  15,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  9,
+                                           "specLabel":  "Profile",
+                                           "specValue":  "Slim, foldable travel silhouette",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  10,
+                                           "specLabel":  "Controls",
+                                           "specValue":  "Minimal tactile earcup buttons",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  11,
+                                           "specLabel":  "Connectivity",
+                                           "specValue":  "Wireless multipoint pairing",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  12,
+                                           "specLabel":  "Carry",
+                                           "specValue":  "Includes soft woven travel pouch",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.898121Z"
+                     },
+                     {
+                         "id":  2,
+                         "categoryId":  2,
+                         "categoryName":  "Studio",
+                         "categorySlug":  "studio",
+                         "name":  "PULSE STUDIO",
+                         "slug":  "pulse-studio",
+                         "tagline":  "Honest detail for long sessions.",
+                         "shortDescription":  "Studio-inspired over-ear headphones with articulated earcups and a padded headband.",
+                         "description":  "Built for focused listening and creative work, PULSE STUDIO pairs a dark anodized chassis with cushioned headband support and detailed acoustic separation.",
+                         "price":  36000.00,
+                         "compareAtPrice":  null,
+                         "stockQuantity":  18,
+                         "sku":  "PLS-STD-002",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  2,
+                                            "imageUrl":  "/assets/products/pulse-studio/primary.jpg",
+                                            "altText":  "PULSE STUDIO Reference Over-Ear Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  3,
+                                              "name":  "Charcoal Matte",
+                                              "colorHex":  "#39332D",
+                                              "skuSuffix":  "CHR",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  18,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  5,
+                                           "specLabel":  "Chassis",
+                                           "specValue":  "Anodized aluminum yokes with stitched headband",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  6,
+                                           "specLabel":  "Acoustic Profile",
+                                           "specValue":  "Neutral studio-inspired tuning",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  7,
+                                           "specLabel":  "Cabling",
+                                           "specValue":  "Detachable braided studio cable included",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  8,
+                                           "specLabel":  "Fit",
+                                           "specValue":  "Articulated over-ear circumaural seal",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.894136Z"
+                     },
+                     {
+                         "id":  1,
+                         "categoryId":  1,
+                         "categoryName":  "Wireless Over-Ear",
+                         "categorySlug":  "wireless-over-ear",
+                         "name":  "PULSE ONE",
+                         "slug":  "pulse-one",
+                         "tagline":  "Everyday acoustic calm.",
+                         "shortDescription":  "Minimal wireless over-ear headphones with soft leather-style cushions and a clean matte finish.",
+                         "description":  "PULSE ONE distills daily listening down to essentials: balanced acoustic tuning, supple ear cushions, and an understated silhouette finished with a subtle PULSE earcup mark.",
+                         "price":  24500.00,
+                         "compareAtPrice":  27500.00,
+                         "stockQuantity":  25,
+                         "sku":  "PLS-ONE-001",
+                         "featured":  true,
+                         "active":  true,
+                         "images":  [
+                                        {
+                                            "id":  1,
+                                            "imageUrl":  "/assets/products/pulse-one/primary.jpg",
+                                            "altText":  "PULSE ONE Wireless Over-Ear Headphones",
+                                            "isPrimary":  true,
+                                            "displayOrder":  0
+                                        }
+                                    ],
+                         "variants":  [
+                                          {
+                                              "id":  1,
+                                              "name":  "Warm Ivory",
+                                              "colorHex":  "#F4F0E8",
+                                              "skuSuffix":  "IVR",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  12,
+                                              "active":  true
+                                          },
+                                          {
+                                              "id":  2,
+                                              "name":  "Deep Obsidian",
+                                              "colorHex":  "#171512",
+                                              "skuSuffix":  "OBS",
+                                              "priceDelta":  0.00,
+                                              "stockQuantity":  13,
+                                              "active":  true
+                                          }
+                                      ],
+                         "specs":  [
+                                       {
+                                           "id":  1,
+                                           "specLabel":  "Driver Architecture",
+                                           "specValue":  "40mm custom dynamic acoustic driver",
+                                           "displayOrder":  0
+                                       },
+                                       {
+                                           "id":  2,
+                                           "specLabel":  "Connectivity",
+                                           "specValue":  "Wireless Bluetooth \u0026 3.5mm wired option",
+                                           "displayOrder":  1
+                                       },
+                                       {
+                                           "id":  3,
+                                           "specLabel":  "Cushioning",
+                                           "specValue":  "Soft protein-leather memory foam",
+                                           "displayOrder":  2
+                                       },
+                                       {
+                                           "id":  4,
+                                           "specLabel":  "Charging",
+                                           "specValue":  "USB-C fast charge",
+                                           "displayOrder":  3
+                                       }
+                                   ],
+                         "createdAt":  "2026-11-13T13:41:50.877315Z"
+                     }
+                 ],
+    "policies":  {
+                     "shipping-policy":  {
+                                             "id":  1,
+                                             "slug":  "shipping-policy",
+                                             "title":  "Shipping Policy",
+                                             "content":  "Orders placed through PULSE are processed within 24 business hours. Nationwide delivery across Pakistan typically arrives within 2 to 5 business days. Orders above Rs. 20,000 qualify for complimentary shipping; a flat Rs. 350 delivery fee applies below that threshold.",
+                                             "updatedAt":  "2026-11-13T13:41:51.016129Z"
+                                         },
+                     "return-policy":  {
+                                           "id":  2,
+                                           "slug":  "return-policy",
+                                           "title":  "Return \u0026 Exchange Policy",
+                                           "content":  "We offer a 7-day return window for unused headphones in original, sealed packaging, or for items that arrive with manufacturing defects. Contact our support team with your order number to initiate a return.",
+                                           "updatedAt":  "2026-11-13T13:41:51.017125Z"
+                                       },
+                     "terms":  {
+                                   "id":  4,
+                                   "slug":  "terms",
+                                   "title":  "Terms of Service",
+                                   "content":  "By using the PULSE storefront, you agree to provide accurate delivery information and acknowledge that all prices are listed in Pakistani Rupees (PKR).",
+                                   "updatedAt":  "2026-11-13T13:41:51.018121Z"
+                               },
+                     "privacy-policy":  {
+                                            "id":  3,
+                                            "slug":  "privacy-policy",
+                                            "title":  "Privacy Policy",
+                                            "content":  "PULSE collects only the contact and delivery details necessary to fulfill your orders, manage your account, and respond to inquiries. Passwords are hashed using BCrypt and never stored in plain text.",
+                                            "updatedAt":  "2026-11-13T13:41:51.017125Z"
+                                        }
+                 },
+    "reviews":  {
+                    "pulse-nova":  [
+                                       {
+                                           "value":  [
+                                                         {
+                                                             "id":  14,
+                                                             "authorName":  "Daniyal P.",
+                                                             "rating":  4,
+                                                             "title":  "Effortless daily studio usability",
+                                                             "comment":  "Sample review: Neutral acoustic staging works equally well for mastering checks and relaxed evening playlists.",
+                                                             "isDemo":  true,
+                                                             "approved":  true,
+                                                             "createdAt":  "2026-11-05T13:41:50.979656Z"
+                                                         },
+                                                         {
+                                                             "id":  13,
+                                                             "authorName":  "Hira T.",
+                                                             "rating":  5,
+                                                             "title":  "Precision-milled Titanium Silver",
+                                                             "comment":  "Sample review: The CNC-machined Titanium Silver yokes feel remarkably solid and look like a precision instrument.",
+                                                             "isDemo":  true,
+                                                             "approved":  true,
+                                                             "createdAt":  "2026-10-24T13:41:50.979656Z"
+                                                         }
+                                                     ],
+                                           "Count":  2
+                                       }
+                                   ],
+                    "pulse-one":  [
+                                      {
+                                          "value":  [
+                                                        {
+                                                            "id":  2,
+                                                            "authorName":  "Saad R.",
+                                                            "rating":  5,
+                                                            "title":  "Clean silhouette",
+                                                            "comment":  "Sample review: Appreciated the lack of flashy logos â just a subtle PULSE mark and balanced everyday sound.",
+                                                            "isDemo":  true,
+                                                            "approved":  true,
+                                                            "createdAt":  "2026-11-02T13:41:50.961713Z"
+                                                        },
+                                                        {
+                                                            "id":  1,
+                                                            "authorName":  "Amina K.",
+                                                            "rating":  5,
+                                                            "title":  "Understated and remarkably comfortable",
+                                                            "comment":  "Sample review: The matte warm ivory finish feels calm on a desk and the cushions stay comfortable through long work afternoons.",
+                                                            "isDemo":  true,
+                                                            "approved":  true,
+                                                            "createdAt":  "2026-10-26T13:41:50.960716Z"
+                                                        }
+                                                    ],
+                                          "Count":  2
+                                      }
+                                  ],
+                    "pulse-aura":  [
+                                       {
+                                           "value":  [
+                                                         {
+                                                             "id":  12,
+                                                             "authorName":  "Ayesha H.",
+                                                             "rating":  5,
+                                                             "title":  "Midnight clarity \u0026 minimalist form",
+                                                             "comment":  "Sample review: Clean Midnight Black chassis with crisp vocal clarity and calm ANC isolation.",
+                                                             "isDemo":  true,
+                                                             "approved":  true,
+                                                             "createdAt":  "2026-11-07T13:41:50.977663Z"
+                                                         },
+                                                         {
+                                                             "id":  11,
+                                                             "authorName":  "Zain M.",
+                                                             "rating":  5,
+                                                             "title":  "Plush cushions for long sessions",
+                                                             "comment":  "Sample review: Slow-rebound ear cushions stay comfortable through multi-hour listening sessions without any ear fatigue.",
+                                                             "isDemo":  true,
+                                                             "approved":  true,
+                                                             "createdAt":  "2026-10-28T13:41:50.976666Z"
+                                                         }
+                                                     ],
+                                           "Count":  2
+                                       }
+                                   ],
+                    "pulse-pro":  [
+                                      {
+                                          "value":  [
+                                                        {
+                                                            "id":  8,
+                                                            "authorName":  "Farah Q.",
+                                                            "rating":  5,
+                                                            "title":  "Deep memory-foam seal",
+                                                            "comment":  "Sample review: Lambskin-feel cushions create a gentle seal that lets subtle acoustic details breathe at low volume.",
+                                                            "isDemo":  true,
+                                                            "approved":  true,
+                                                            "createdAt":  "2026-11-06T13:41:50.971681Z"
+                                                        },
+                                                        {
+                                                            "id":  7,
+                                                            "authorName":  "Kamran D.",
+                                                            "rating":  5,
+                                                            "title":  "Flagship quietness",
+                                                            "comment":  "Sample review: Brushed bronze yokes look refined in person and the hybrid ANC silences office chatter effortlessly.",
+                                                            "isDemo":  true,
+                                                            "approved":  true,
+                                                            "createdAt":  "2026-10-25T13:41:50.970683Z"
+                                                        }
+                                                    ],
+                                          "Count":  2
+                                      }
+                                  ],
+                    "pulse-arctic":  [
+                                         {
+                                             "value":  [
+                                                           {
+                                                               "id":  24,
+                                                               "authorName":  "Fawad Y.",
+                                                               "rating":  4,
+                                                               "title":  "Easy comfort for daily use",
+                                                               "comment":  "Sample review: Lightweight headband and smooth multipoint Bluetooth make switching between desk and travel effortless.",
+                                                               "isDemo":  true,
+                                                               "approved":  true,
+                                                               "createdAt":  "2026-11-11T13:41:50.997192Z"
+                                                           },
+                                                           {
+                                                               "id":  23,
+                                                               "authorName":  "Kiran E.",
+                                                               "rating":  5,
+                                                               "title":  "Calm Ice Blue minimalism",
+                                                               "comment":  "Sample review: The soft Ice Blue finish and satin metallic trim give these a crisp, modern gallery aesthetic.",
+                                                               "isDemo":  true,
+                                                               "approved":  true,
+                                                               "createdAt":  "2026-11-02T13:41:50.996194Z"
+                                                           }
+                                                       ],
+                                             "Count":  2
+                                         }
+                                     ],
+                    "pulse-eclipse":  [
+                                          {
+                                              "value":  [
+                                                            {
+                                                                "id":  16,
+                                                                "authorName":  "Mahira C.",
+                                                                "rating":  5,
+                                                                "title":  "Warmth and all-day comfort",
+                                                                "comment":  "Sample review: Supple cushions and warm midrange tuning make long vocal and jazz sessions genuinely relaxing.",
+                                                                "isDemo":  true,
+                                                                "approved":  true,
+                                                                "createdAt":  "2026-11-08T13:41:50.982647Z"
+                                                            },
+                                                            {
+                                                                "id":  15,
+                                                                "authorName":  "Bilal S.",
+                                                                "rating":  5,
+                                                                "title":  "Distinctive Deep Burgundy tone",
+                                                                "comment":  "Sample review: The Deep Burgundy leather paired with dark bronze hardware makes a quiet, editorial statement.",
+                                                                "isDemo":  true,
+                                                                "approved":  true,
+                                                                "createdAt":  "2026-10-27T13:41:50.981650Z"
+                                                            }
+                                                        ],
+                                              "Count":  2
+                                          }
+                                      ],
+                    "pulse-obsidian":  [
+                                           {
+                                               "value":  [
+                                                             {
+                                                                 "id":  20,
+                                                                 "authorName":  "Sadia G.",
+                                                                 "rating":  5,
+                                                                 "title":  "Balanced poise and comfort",
+                                                                 "comment":  "Sample review: Gentle clamping force and clear beamforming mics make them dependable from morning meetings to night listening.",
+                                                                 "isDemo":  true,
+                                                                 "approved":  true,
+                                                                 "createdAt":  "2026-11-09T13:41:50.990693Z"
+                                                             },
+                                                             {
+                                                                 "id":  19,
+                                                                 "authorName":  "Omar F.",
+                                                                 "rating":  5,
+                                                                 "title":  "Rich Forest Green finish",
+                                                                 "comment":  "Sample review: The matte Forest Green colorway with gunmetal accents feels architectural and refreshingly distinct.",
+                                                                 "isDemo":  true,
+                                                                 "approved":  true,
+                                                                 "createdAt":  "2026-10-29T13:41:50.990147Z"
+                                                             }
+                                                         ],
+                                               "Count":  2
+                                           }
+                                       ],
+                    "pulse-cloud":  [
+                                        {
+                                            "value":  [
+                                                          {
+                                                              "id":  18,
+                                                              "authorName":  "Hassan V.",
+                                                              "rating":  4,
+                                                              "title":  "Weightless everyday listening",
+                                                              "comment":  "Sample review: At 218 grams, these disappear on your head during morning commutes and back-to-back calls.",
+                                                              "isDemo":  true,
+                                                              "approved":  true,
+                                                              "createdAt":  "2026-11-01T13:41:50.987646Z"
+                                                          },
+                                                          {
+                                                              "id":  17,
+                                                              "authorName":  "Mariam N.",
+                                                              "rating":  5,
+                                                              "title":  "Serene Pearl White aesthetics",
+                                                              "comment":  "Sample review: Clean Pearl White finish looks gallery-ready on a workspace without drawing loud attention.",
+                                                              "isDemo":  true,
+                                                              "approved":  true,
+                                                              "createdAt":  "2026-10-21T13:41:50.986649Z"
+                                                          }
+                                                      ],
+                                            "Count":  2
+                                        }
+                                    ],
+                    "pulse-studio":  [
+                                         {
+                                             "value":  [
+                                                           {
+                                                               "id":  4,
+                                                               "authorName":  "Nadia W.",
+                                                               "rating":  4,
+                                                               "title":  "Braided cable and sturdy yokes",
+                                                               "comment":  "Sample review: Anodized chassis feels built for studio desks, with clear stereo separation on acoustic recordings.",
+                                                               "isDemo":  true,
+                                                               "approved":  true,
+                                                               "createdAt":  "2026-11-04T13:41:50.964703Z"
+                                                           },
+                                                           {
+                                                               "id":  3,
+                                                               "authorName":  "Hamza M.",
+                                                               "rating":  5,
+                                                               "title":  "Honest midrange for editing",
+                                                               "comment":  "Sample review: The articulated earcups and padded headband sit comfortably through four-hour mixing and dialogue edits.",
+                                                               "isDemo":  true,
+                                                               "approved":  true,
+                                                               "createdAt":  "2026-10-22T13:41:50.964703Z"
+                                                           }
+                                                       ],
+                                             "Count":  2
+                                         }
+                                     ],
+                    "pulse-spectra":  [
+                                          {
+                                              "value":  [
+                                                            {
+                                                                "id":  22,
+                                                                "authorName":  "Mehreen I.",
+                                                                "rating":  5,
+                                                                "title":  "Immersive, composed soundstage",
+                                                                "comment":  "Sample review: Spacious high-frequency detail and deep, controlled bass make orchestral and acoustic tracks shine.",
+                                                                "isDemo":  true,
+                                                                "approved":  true,
+                                                                "createdAt":  "2026-11-10T13:41:50.993203Z"
+                                                            },
+                                                            {
+                                                                "id":  21,
+                                                                "authorName":  "Yusuf A.",
+                                                                "rating":  5,
+                                                                "title":  "Refined Champagne Gold accents",
+                                                                "comment":  "Sample review: Matte Champagne Gold hardware catches soft room light subtly without ever looking flashy.",
+                                                                "isDemo":  true,
+                                                                "approved":  true,
+                                                                "createdAt":  "2026-10-31T13:41:50.993203Z"
+                                                            }
+                                                        ],
+                                              "Count":  2
+                                          }
+                                      ],
+                    "pulse-air":  [
+                                      {
+                                          "value":  [
+                                                        {
+                                                            "id":  6,
+                                                            "authorName":  "Sana L.",
+                                                            "rating":  4,
+                                                            "title":  "Intuitive tactile buttons",
+                                                            "comment":  "Sample review: Multipoint switching between laptop and phone is seamless and the featherweight clamp never pinches.",
+                                                            "isDemo":  true,
+                                                            "approved":  true,
+                                                            "createdAt":  "2026-10-30T13:41:50.967694Z"
+                                                        },
+                                                        {
+                                                            "id":  5,
+                                                            "authorName":  "Tariq J.",
+                                                            "rating":  5,
+                                                            "title":  "Packs flat without effort",
+                                                            "comment":  "Sample review: Slim folding hinges slip straight into a carry-on and the soft beige finish stays understated on flights.",
+                                                            "isDemo":  true,
+                                                            "approved":  true,
+                                                            "createdAt":  "2026-10-19T13:41:50.967694Z"
+                                                        }
+                                                    ],
+                                          "Count":  2
+                                      }
+                                  ],
+                    "pulse-play":  [
+                                       {
+                                           "value":  [
+                                                         {
+                                                             "id":  10,
+                                                             "authorName":  "Rania B.",
+                                                             "rating":  4,
+                                                             "title":  "Breathable cushions for long sessions",
+                                                             "comment":  "Sample review: Hybrid fabric-leather pads stay cool during evening co-op matches and the retractable mic tucks away cleanly.",
+                                                             "isDemo":  true,
+                                                             "approved":  true,
+                                                             "createdAt":  "2026-11-03T13:41:50.974670Z"
+                                                         },
+                                                         {
+                                                             "id":  9,
+                                                             "authorName":  "Usman Z.",
+                                                             "rating":  5,
+                                                             "title":  "Zero RGB clutter",
+                                                             "comment":  "Sample review: Finally a gaming headset in charcoal slate that looks architectural on a desk and sounds crisp in voice chat.",
+                                                             "isDemo":  true,
+                                                             "approved":  true,
+                                                             "createdAt":  "2026-10-23T13:41:50.973674Z"
+                                                         }
+                                                     ],
+                                           "Count":  2
+                                       }
+                                   ]
+                },
+    "faqs":  {
+                 "value":  [
+                               {
+                                   "id":  1,
+                                   "category":  "Orders",
+                                   "question":  "How do I place an order on PULSE?",
+                                   "answer":  "Select your preferred PULSE model, choose a finish if applicable, add it to your bag, and complete checkout with Cash on Delivery.",
+                                   "displayOrder":  1,
+                                   "active":  true
+                               },
+                               {
+                                   "id":  2,
+                                   "category":  "Shipping",
+                                   "question":  "Where does PULSE deliver and how long does it take?",
+                                   "answer":  "We deliver nationwide across Pakistan. Standard dispatch takes 2 to 4 business days in major cities and 4 to 6 business days elsewhere.",
+                                   "displayOrder":  2,
+                                   "active":  true
+                               },
+                               {
+                                   "id":  3,
+                                   "category":  "Payments",
+                                   "question":  "Which payment methods are supported?",
+                                   "answer":  "Cash on Delivery (COD) is active for all orders. JazzCash and Easypaisa options are displayed as integration-ready.",
+                                   "displayOrder":  3,
+                                   "active":  true
+                               },
+                               {
+                                   "id":  4,
+                                   "category":  "Returns",
+                                   "question":  "What is your return policy?",
+                                   "answer":  "Unopened or defective items may be returned within 7 days of delivery in original packaging.",
+                                   "displayOrder":  4,
+                                   "active":  true
+                               },
+                               {
+                                   "id":  5,
+                                   "category":  "Products",
+                                   "question":  "Are these concept products editable?",
+                                   "answer":  "Yes. PULSE is an independent concept brand created by Mskayy; product details, pricing, and inventory are managed in MySQL via the Admin Dashboard.",
+                                   "displayOrder":  5,
+                                   "active":  true
+                               }
+                           ],
+                 "Count":  5
+             },
+    "banners":  {
+                    "value":  [
+                                  {
+                                      "id":  2,
+                                      "placement":  "PROMOTIONAL",
+                                      "title":  "The Quiet Luxury Collection",
+                                      "subtitle":  "Five considered silhouettes engineered for clarity, comfort, and calm.",
+                                      "ctaLabel":  "Shop PULSE",
+                                      "ctaLink":  "/shop",
+                                      "active":  true,
+                                      "updatedAt":  "2026-11-13T13:41:51.008154Z"
+                                  },
+                                  {
+                                      "id":  1,
+                                      "placement":  "ANNOUNCEMENT",
+                                      "title":  "Complimentary nationwide delivery across Pakistan on orders above Rs. 20,000",
+                                      "subtitle":  null,
+                                      "ctaLabel":  "Explore Collection",
+                                      "ctaLink":  "/shop",
+                                      "active":  true,
+                                      "updatedAt":  "2026-11-13T13:41:51.006161Z"
+                                  }
+                              ],
+                    "Count":  2
+                },
+    "categories":  {
+                       "value":  [
+                                     {
+                                         "id":  1,
+                                         "name":  "Wireless Over-Ear",
+                                         "slug":  "wireless-over-ear",
+                                         "description":  "Everyday wireless headphones crafted for clarity and comfort.",
+                                         "displayOrder":  1,
+                                         "active":  true
+                                     },
+                                     {
+                                         "id":  2,
+                                         "name":  "Studio",
+                                         "slug":  "studio",
+                                         "description":  "Precision-tuned headphones for music listening and studio-inspired sessions.",
+                                         "displayOrder":  2,
+                                         "active":  true
+                                     },
+                                     {
+                                         "id":  3,
+                                         "name":  "Lightweight Wireless",
+                                         "slug":  "lightweight-wireless",
+                                         "description":  "Slim, travel-ready headphones designed for effortless daily wear.",
+                                         "displayOrder":  3,
+                                         "active":  true
+                                     },
+                                     {
+                                         "id":  4,
+                                         "name":  "Noise-Cancelling",
+                                         "slug":  "noise-cancelling",
+                                         "description":  "Flagship acoustic isolation with refined metallic accents.",
+                                         "displayOrder":  4,
+                                         "active":  true
+                                     },
+                                     {
+                                         "id":  5,
+                                         "name":  "Gaming",
+                                         "slug":  "gaming",
+                                         "description":  "Restrained luxury gaming audio with integrated microphone.",
+                                         "displayOrder":  5,
+                                         "active":  true
+                                     }
+                                 ],
+                       "Count":  5
+                   }
+}

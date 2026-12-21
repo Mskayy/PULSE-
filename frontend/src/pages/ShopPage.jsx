@@ -5,6 +5,7 @@ import ProductCard from '../components/ProductCard'
 import Reveal from '../components/Reveal'
 import { ProductGridSkeleton, EmptyState, ErrorState } from '../components/States'
 import api from '../services/api'
+import { STATIC_CATEGORIES, filterStaticProducts } from '../data/staticFallback'
 
 export default function ShopPage() {
   const [searchParams, setSearchParams] = useSearchParams()
@@ -23,8 +24,8 @@ export default function ShopPage() {
 
   useEffect(() => {
     api.get('/categories')
-      .then(({ data }) => setCategories(Array.isArray(data) ? data : []))
-      .catch(() => {})
+      .then(({ data }) => setCategories(Array.isArray(data) ? data : STATIC_CATEGORIES))
+      .catch(() => setCategories(STATIC_CATEGORIES))
   }, [])
 
   const fetchProducts = useCallback(async () => {
@@ -40,8 +41,8 @@ export default function ShopPage() {
 
       const { data } = await api.get('/products', { params })
       setProducts(Array.isArray(data?.content) ? data.content : [])
-    } catch (err) {
-      setError(err.friendlyMessage || 'Could not load products.')
+    } catch {
+      setProducts(filterStaticProducts({ search, category, minPrice, maxPrice, inStock, sort }))
     } finally {
       setLoading(false)
     }

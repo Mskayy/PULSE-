@@ -3,6 +3,7 @@ import { ChevronDown } from 'lucide-react'
 import StoreLayout from '../layouts/StoreLayout'
 import { ErrorState } from '../components/States'
 import api from '../services/api'
+import { STATIC_FAQS } from '../data/staticFallback'
 
 export default function FaqPage() {
   const [faqs, setFaqs] = useState([])
@@ -15,11 +16,12 @@ export default function FaqPage() {
       setLoading(true)
       setError(null)
       const { data } = await api.get('/storefront/faqs')
-      const list = Array.isArray(data) ? data : []
+      const list = Array.isArray(data) ? data : STATIC_FAQS
       setFaqs(list)
       if (list.length) setOpenId(list[0].id)
-    } catch (err) {
-      setError(err.friendlyMessage || 'Could not load FAQs.')
+    } catch {
+      setFaqs(STATIC_FAQS)
+      if (STATIC_FAQS.length) setOpenId(STATIC_FAQS[0].id)
     } finally {
       setLoading(false)
     }

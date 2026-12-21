@@ -1,6 +1,13 @@
 import { createContext, useContext, useEffect, useState, useCallback } from 'react'
 import api from '../services/api'
 import { useAuth } from './AuthContext'
+import {
+  readLocalCart,
+  addToLocalCart,
+  updateLocalCartItem,
+  removeLocalCartItem,
+  clearLocalCart,
+} from '../data/staticFallback'
 
 const CartContext = createContext(null)
 
@@ -27,7 +34,7 @@ export function CartProvider({ children }) {
       const { data } = await api.get('/cart')
       setCart(normalizeCart(data))
     } catch {
-      setCart(EMPTY_CART)
+      setCart(readLocalCart())
     } finally {
       setLoading(false)
     }
@@ -38,31 +45,55 @@ export function CartProvider({ children }) {
   }, [fetchCart, user?.id])
 
   const addItem = async (productId, variantId = null, quantity = 1) => {
-    const { data } = await api.post('/cart/items', { productId, variantId, quantity })
-    const safe = normalizeCart(data)
-    setCart(safe)
-    return safe
+    try {
+      const { data } = await api.post('/cart/items', { productId, variantId, quantity })
+      const safe = normalizeCart(data)
+      setCart(safe)
+      return safe
+    } catch {
+      const local = addToLocalCart(productId, variantId, quantity)
+      setCart(local)
+      return local
+    }
   }
 
   const updateItem = async (itemId, quantity) => {
-    const { data } = await api.put(`/cart/items/${itemId}`, { quantity })
-    const safe = normalizeCart(data)
-    setCart(safe)
-    return safe
+    try {
+      const { data } = await api.put(`/cart/items/${itemId}`, { quantity })
+      const safe = normalizeCart(data)
+      setCart(safe)
+      return safe
+    } catch {
+      const local = updateLocalCartItem(itemId, quantity)
+      setCart(local)
+      return local
+    }
   }
 
   const removeItem = async (itemId) => {
-    const { data } = await api.delete(`/cart/items/${itemId}`)
-    const safe = normalizeCart(data)
-    setCart(safe)
-    return safe
+    try {
+      const { data } = await api.delete(`/cart/items/${itemId}`)
+      const safe = normalizeCart(data)
+      setCart(safe)
+      return safe
+    } catch {
+      const local = removeLocalCartItem(itemId)
+      setCart(local)
+      return local
+    }
   }
 
   const clearCart = async () => {
-    const { data } = await api.delete('/cart')
-    const safe = normalizeCart(data)
-    setCart(safe)
-    return safe
+    try {
+      const { data } = await api.delete('/cart')
+      const safe = normalizeCart(data)
+      setCart(safe)
+      return safe
+    } catch {
+      const local = clearLocalCart()
+      setCart(local)
+      return local
+    }
   }
 
   return (

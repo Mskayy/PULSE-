@@ -8,6 +8,7 @@ import { SplitHeadline, ScrollParallax } from '../components/MotionPrimitives'
 import { ProductGridSkeleton, ErrorState } from '../components/States'
 import api from '../services/api'
 import { useToast } from '../context/ToastContext'
+import { STATIC_PRODUCTS, STATIC_CATEGORIES, STATIC_BANNERS } from '../data/staticFallback'
 
 const STORY_PILLARS = [
   {
@@ -103,13 +104,16 @@ export default function HomePage() {
         api.get('/storefront/banners'),
         api.get('/categories'),
       ])
-      setProducts(Array.isArray(prodRes.data) ? prodRes.data : [])
-      setCategories(Array.isArray(catRes.data) ? catRes.data : [])
-      const banners = Array.isArray(bannerRes.data) ? bannerRes.data : []
+      setProducts(Array.isArray(prodRes.data) ? prodRes.data : STATIC_PRODUCTS)
+      setCategories(Array.isArray(catRes.data) ? catRes.data : STATIC_CATEGORIES)
+      const banners = Array.isArray(bannerRes.data) ? bannerRes.data : STATIC_BANNERS
       const promo = banners.find((b) => b.placement === 'PROMOTIONAL' && b.active)
       if (promo) setPromoBanner(promo)
-    } catch (err) {
-      setError(err.friendlyMessage || 'Could not load featured collection.')
+    } catch {
+      setProducts(STATIC_PRODUCTS)
+      setCategories(STATIC_CATEGORIES)
+      const promo = STATIC_BANNERS.find((b) => b.placement === 'PROMOTIONAL' && b.active)
+      if (promo) setPromoBanner(promo)
     } finally {
       setLoading(false)
     }

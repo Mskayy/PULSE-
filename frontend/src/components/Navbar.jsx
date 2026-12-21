@@ -5,6 +5,7 @@ import PulseWordmark from './PulseWordmark'
 import { useAuth } from '../context/AuthContext'
 import { useCart } from '../context/CartContext'
 import api from '../services/api'
+import { STATIC_BANNERS } from '../data/staticFallback'
 
 export default function Navbar() {
   const { user } = useAuth()
@@ -27,11 +28,14 @@ export default function Navbar() {
   useEffect(() => {
     api.get('/storefront/banners')
       .then(({ data }) => {
-        const banners = Array.isArray(data) ? data : []
+        const banners = Array.isArray(data) ? data : STATIC_BANNERS
         const ann = banners.find((b) => b.placement === 'ANNOUNCEMENT' && b.active)
         if (ann) setAnnouncement(ann)
       })
-      .catch(() => {})
+      .catch(() => {
+        const ann = STATIC_BANNERS.find((b) => b.placement === 'ANNOUNCEMENT' && b.active)
+        if (ann) setAnnouncement(ann)
+      })
   }, [])
 
   const handleSearchSubmit = (e) => {
