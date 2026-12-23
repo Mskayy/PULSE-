@@ -61,7 +61,6 @@ From `backend/`:
 # Or with local H2 (MySQL compatibility mode) for quick local testing:
 .\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=dev-h2"
 ```
-Backend runs at `http://localhost:8080`.
 
 ### 4. Start the Frontend
 From `frontend/`:
@@ -69,14 +68,9 @@ From `frontend/`:
 npm.cmd install
 npm.cmd run dev
 ```
-Frontend runs at `http://localhost:5173`.
 
 ### 5. First Admin Account
 Set `PULSE_ADMIN_EMAIL` and `PULSE_ADMIN_PASSWORD` in your environment before starting the backend. If no `ADMIN` user exists yet, the backend bootstraps the initial admin account on startup using BCrypt hashing.
-
-### 6. Accessing the Website & Admin Dashboard
-- **Storefront:** `http://localhost:5173`
-- **Admin Dashboard:** `http://localhost:5173/admin` (requires `ADMIN` role login at `/login`)
 
 ### 7. Running Tests
 ```powershell
@@ -88,4 +82,3 @@ cd backend
 cd frontend
 npm.cmd run build
 ```
-
